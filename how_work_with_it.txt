@@ -1,0 +1,18 @@
+go to main under src
+
+change ip to hacker machine (server)
+
+then open cmd in the same package directory 
+
+write this 
+
+pyinstaller --onefile --noconsole --name "happynewyear" --paths="src/my_package" src/my_package/main.py
+
+bingo you have an exe file 
+
+
+
+
+git add .
+git commit -m "Mise à jour de l'IP"
+git push origin main
